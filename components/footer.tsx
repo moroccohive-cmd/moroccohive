@@ -1,6 +1,6 @@
 import Link from "next/link"
 import Image from "next/image"
-import { MapPin, Phone, Mail, MessageCircle } from "lucide-react"
+import { MapPin, Phone, Mail, MessageCircle, Instagram } from "lucide-react"
 import { TrustpilotBadge } from "@/components/trustpilot-badge"
 import { DEFAULT_LOCALE, LOCALES, LOCALE_META, localizePath, type Locale } from "@/lib/i18n/config"
 import { getMessages } from "@/lib/i18n/messages"
@@ -122,6 +122,17 @@ export function Footer({ locale = DEFAULT_LOCALE }: { locale?: Locale }) {
                                 <MessageCircle className="w-4 h-4 mr-2 flex-shrink-0 text-primary" />
                                 <a href="https://wa.me/212681134299" className="hover:text-primary transition-colors">
                                     +212 681134299
+                                </a>
+                            </li>
+                            <li className="flex items-center text-sm text-muted-foreground">
+                                <Instagram className="w-4 h-4 mr-2 flex-shrink-0 text-primary" />
+                                <a
+                                    href="https://www.instagram.com/moroccohive/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="hover:text-primary transition-colors"
+                                >
+                                    @moroccohive
                                 </a>
                             </li>
                         </ul>
